@@ -31,4 +31,4 @@ This guide explains how to access a running Angular container using Docker Deskt
 
 
 
-[README](./README.md)
+[README](./../../README.md)

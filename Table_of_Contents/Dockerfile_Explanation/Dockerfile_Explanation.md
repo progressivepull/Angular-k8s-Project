@@ -172,4 +172,4 @@ http://localhost:4200
 6. Document port 4200.
 7. Start the Angular development server and make it accessible outside the container.
 
-[README](./README.md)
+[README](./../../README.md)
