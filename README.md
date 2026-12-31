@@ -1,7 +1,9 @@
 # Angular-k8s-Project
 
+**Author:** John Smith  
+**Project Folder Name:** my-angular-app  
+**Completion Date:** 12/30/2026
 
-By John Smith
 
 # Table of Contents
 * [Dockerfile Explanation](./Table_of_Contents/Dockerfile_Explanation/Dockerfile_Explanation.md)
