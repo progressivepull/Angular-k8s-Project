@@ -3,6 +3,10 @@
 
 By John Smith
 
+# Table of Contents
+* [Dockerfile Explanation](./Table_of_Contents/Dockerfile_Explanation./Dockerfile_Explanation.md)
+* [How to Access an Angular Container Terminal Using Docker Desktop](./Table_of_Contents/Access_Container_Terminal/Access_Container_Terminal.md)
+
 ## Project Structure
 
 <img src="media/image1.png" style="width:4.0in;height:3.5in" />
@@ -109,8 +113,3 @@ Based on your GitHub/Docker Hub username:
 ```bash
 progressivepull/my-angular-app:latest
 ```
-
-# Table of Contents
-* [Dockerfile Explanation](./Dockerfile_Explanation.md)
-* [How to Access an Angular Container Terminal Using Docker Desktop](./Access_Container_Terminal.md)
-
