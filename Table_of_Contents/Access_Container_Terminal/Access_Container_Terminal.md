@@ -5,6 +5,25 @@ This guide explains how to access a running Angular container using Docker Deskt
 ## Go the the Containers Tab
 <img src="./Access_Container_Terminal_media/media/container-list.png" style="width=6.924116360454943in;height=2.4311373578302713in" />
 
+To see your running Docker containers:
+
+```bash
+docker ps
+```
+
+To see all containers, including stopped ones:
+
+```bash
+docker ps -a
+```
+
+Other useful commands (replace <container> with its name or ID):
+
+```
+CONTAINER ID   IMAGE                        COMMAND                  CREATED         STATUS              PORTS                                         NAMES
+3976ab99b2ff   my-angular-app-angular-app   "docker-entrypoint.s…"   2 minutes ago   Up About a minute   0.0.0.0:4200->4200/tcp, [::]:4200->4200/tcp   angular-app
+```
+
 ## Open the Terminal
 <img src="./Access_Container_Terminal_media/media/open-in-termial.png" style="width:6.87295384951881in;height:2.413173665791776in" />
 
