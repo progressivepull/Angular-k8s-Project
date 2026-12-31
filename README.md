@@ -4,7 +4,7 @@
 By John Smith
 
 # Table of Contents
-* [Dockerfile Explanation](./Table_of_Contents/Dockerfile_Explanation./Dockerfile_Explanation.md)
+* [Dockerfile Explanation](./Table_of_Contents/Dockerfile_Explanation/Dockerfile_Explanation.md)
 * [How to Access an Angular Container Terminal Using Docker Desktop](./Table_of_Contents/Access_Container_Terminal/Access_Container_Terminal.md)
 
 ## Project Structure
