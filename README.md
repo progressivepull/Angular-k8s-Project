@@ -49,7 +49,7 @@ docker ps
 ```
 Expected output:
 
-<img src="media/image2.png" style="width:8.5in;height:2.5in" />
+<img src="media/image2.png" style="width:8.5in;height:4.0in" />
 
 # Docker Hub repository information
 
